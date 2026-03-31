@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Mnku 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  overflow: hidden;
+  color: #fff;
+}
+
+.page {
+  display: none;
+  height: 100vh;
+  padding: 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.active {
+  display: flex;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 40px;
+}
+
+.text {
+  font-size: 20px;
+  max-width: 800px;
+  white-space: pre-line;
+  margin-top: 20px;
+}
+
+.btn {
+  margin-top: 30px;
+  padding: 15px 25px;
+  font-size: 22px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4b7d;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background: #ff1e63;
+}
+
+/* Falling hearts */
+.heart {
+  position: absolute;
+  color: pink;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10vh);
+  }
+  100% {
+    transform: translateY(110vh);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Pages -->
+
+<div class="page active" id="page1">
+<h1>Hey Pyari Mnku 💗</h1>
+<div class="text" id="text1"></div>
+<button class="btn" onclick="nextPage()">💗 Next</button>
+</div>
+
+<div class="page" id="page2">
+<h1>Itna Stress Mat Lo 💖</h1>
+<div class="text" id="text2"></div>
+<button class="btn" onclick="nextPage()">💗 Next</button>
+</div>
+
+<div class="page" id="page3">
+<h1>Tum Important Ho 💕</h1>
+<div class="text" id="text3"></div>
+<button class="btn" onclick="nextPage()">💗 Next</button>
+</div>
+
+<div class="page" id="page4">
+<h1>Believe in Yourself 🌸</h1>
+<div class="text" id="text4"></div>
+<button class="btn" onclick="nextPage()">💗 Next</button>
+</div>
+
+<div class="page" id="page5">
+<h1>Final Message ❤️</h1>
+<div class="text" id="text5"></div>
+</div>
+
+<script>
+
+let current = 1;
+
+function nextPage() {
+  document.getElementById("page" + current).classList.remove("active");
+  current++;
+  document.getElementById("page" + current).classList.add("active");
+  typeText(current);
+}
+
+// Messages (exact copy)
+const messages = [
+
+`Hey pyari Mnku… 💗  
+Sabse pehle ek baat — tum thak gayi ho na? Itna soch-soch ke… itna pressure leke… 😿  
+
+Mujhe pata hai tum bol rahi ho ki “sirf 75% banenge”  
+Par sach bataun?  
+Tum marks nahi ho… tum usse bohot zyada ho ✨  
+
+Tumne jo mehnat kari hai na…  
+wo kisi percentage se measure hi nahi ho sakti 💯  
+
+Aur ek baat dhyaan se suno…  
+Result abhi aaya hi nahi hai…  
+aur tumne already apne aap ko judge kar diya 😔  
+
+Kya pata 75 se zyada aaye?  
+Kya pata tum surprise ho jao?  
+Kya pata tum khud pe proud feel karo? 🌸  
+
+Tumhara dimaag overthinking kar raha hai…  
+par reality itni buri nahi hoti jitni hum soch lete hain 💭  
+
+So ab bas… thoda sa smile karo 😊  
+Aur aage chalo… main hoon na tumhare saath 💗`,
+
+`Mnku… meri baat dhyaan se suno… 💗  
+
+Tum itna stress kyu le rahi ho?  
+Kya marks tumhari value decide karte hain?  
+
+Nahi na…  
+
+Tumhari smile… tumhara nature… tumhara effort…  
+ye sab zyada important hai 🌷  
+
+Har student ko lagta hai result ke time —  
+“yaar kaash aur accha hota…”  
+
+But sach ye hai…  
+koi bhi perfect nahi hota  
+
+Aur tumne jo kiya…  
+wo tumhari best capacity thi us time pe ✨  
+
+Aur main sach bol raha hu…  
+75% bhi koi choti baat nahi hoti 😤  
+
+Aur fir bhi…  
+result abhi final nahi hai…  
+tum underestimate kar rahi ho khud ko 💫  
+
+Tum strong ho…  
+tumne itna handle kiya hai already…  
+
+To ye choti si tension tumhe kaise hara degi? 😌  
+
+Main tumhe aise udaas nahi dekh sakta…  
+tum hasi hui hi acchi lagti ho 💗`,
+
+`Mnku… 💗  
+
+Ek baat dil se bolu?  
+Tum mere liye marks se zyada important ho… bohot zyada 😌  
+
+Agar kal result acha aata hai — main khush  
+Agar expected nahi aata — fir bhi main tumhare saath 💯  
+
+Kyuki…  
+tum result nahi ho…  
+tum meri pyari Mnku ho 💖  
+
+Aur tumhari life sirf ek result se decide nahi hoti…  
+ye bas ek small part hai journey ka ✨  
+
+Aage tum aur accha karogi…  
+aur strong banogi…  
+aur proud feel karogi khud pe 🌸  
+
+Aur haan…  
+agar thoda sa bhi darr lag raha hai na…  
+
+to bas ye sochna —  
+“Main akeli nahi hoon…”  
+
+Main hoon tumhare saath 💗`,
+
+`Mnku… 🌸  
+
+Ab ek kaam karo…  
+apne aap ko mirror me dekho…  
+
+Aur bolo —  
+“Main capable hoon”  
+
+Kyuki tum sach me ho 💯  
+
+Tumhari mehnat waste nahi jaati kabhi…  
+chahe result immediately na dikhe…  
+
+Life me bohot chances milte hain…  
+aur tum un sab me shine karogi ✨  
+
+Ye result bas ek step hai…  
+end nahi hai 💫  
+
+Aur ek secret…  
+jo log overthink karte hain na…  
+
+wo actually zyada caring hote hain…  
+aur tum bhi waise hi ho 💗  
+
+Bas ab thoda sa relax karo…  
+deep breath lo…  
+aur trust karo khud pe 😌  
+
+Main tumhare saath hoon… har situation me 💞`,
+
+`Mnku… 💗  
+
+Agar tum ye yahan tak padh rahi ho…  
+to bas ek last baat…  
+
+Result chahe jo bhi aaye…  
+tum kabhi akeli nahi ho 💯  
+
+Main hamesha tumhare saath hoon…  
+tumhari smile ke liye…  
+tumhari happiness ke liye…  
+
+Aur tumhari har tension ko half karne ke liye 💖  
+
+Tum strong ho…  
+tum beautiful ho…  
+tum enough ho ✨  
+
+Aur haan…  
+I love you 💗  
+
+Main hamesha tumhare saath hoon…  
+hamesha… forever 💞`
+];
+
+// Typing effect
+function typeText(page) {
+  let textElement = document.getElementById("text" + page);
+  let msg = messages[page-1];
+  textElement.innerHTML = "";
+  let i = 0;
+
+  function typing() {
+    if (i < msg.length) {
+      textElement.innerHTML += msg.charAt(i);
+      i++;
+      setTimeout(typing, 20);
+    }
+  }
+  typing();
+}
+
+// Start first page typing
+typeText(1);
+
+// Falling hearts
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "💗";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+  heart.style.fontSize = (Math.random() * 20 + 20) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+setInterval(createHeart, 300);
+
+</script>
+
+</body>
+</html>
